@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>إنشاء حملة - منصة عطاء</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>عطاء Ataa</h1>
+
+        <p>منصة تجمع القلوب على هدف واحد</p>
+
+    </header>
+
+    <nav>
+
+        <ul>
+
+            <li><a href="index.html">الرئيسية</a></li>
+
+            <li><a href="campaigns.html">الحملات</a></li>
+
+            <li><a href="create-campaign.html">إنشاء حملة</a></li>
+
+            <li><a href="about.html">عن المنصة</a></li>
+
+            <li><a href="contact.html">تواصل معنا</a></li>
+
+        </ul>
+
+    </nav>
+
+    <main>
+
+      <section class="create-campaign">
+
+    <h2>إنشاء حملة جديدة</h2>
+
+    <p>قدّم طلبك لمراجعة الحملة قبل نشرها على منصة عطاء.</p>
+
+    <form id="createCampaignForm">
+
+        <label>اسم صاحب الحملة</label>
+
+        <input type="text" id="ownerName" placeholder="أدخل اسمك الكامل" required>
+
+        <label>عنوان الحملة</label>
+
+        <input type="text" id="newCampaignTitle" placeholder="أدخل عنوان الحملة" required>
+
+        <label>نوع الحملة</label>
+
+        <select id="newCampaignType" required>
+
+            <option value="">اختر نوع الحملة</option>
+
+            <option value="medical">حالات طبية</option>
+
+            <option value="humanitarian">حالات إنسانية</option>
+
+            <option value="food">دعم الغذاء</option>
+
+            <option value="emergency">حالات طارئة</option>
+
+        </select>
+
+        <label>المبلغ المطلوب (د.ل)</label>
+
+        <input type="number" id="newCampaignGoal" min="1" placeholder="أدخل المبلغ المطلوب" required>
+
+        <label>وصف الحملة</label>
+
+        <textarea id="newCampaignDescription" placeholder="اكتب تفاصيل الحملة..." required></textarea>
+
+        <button type="submit" class="btn">إرسال الحملة للمراجعة</button>
+        <div id="campaignSuccess" class="campaign-success"></div>
+
+    </form>
+
+</section>
+
+    </main>
+  <script src="script.js"></script>
+ </body>
+
+</html>
